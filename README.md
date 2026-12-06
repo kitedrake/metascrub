@@ -111,7 +111,7 @@ open build/MetaScrub.app
 
 Requires macOS 26 (Liquid Glass) and Xcode 26 or newer; the script uses Xcode's toolchain. Copy
 the app to /Applications to keep it. The icon is drawn by `icon/make_icon.swift` as an Icon
-Composer document with a light and a dark version (`icon/AppIcon.icon`); run `icon/make-icns.sh`
+Composer document, a near-black tile in light and dark mode alike (`icon/AppIcon.icon`); run `icon/make-icns.sh`
 to rebuild it and compile it into `Resources/Assets.car`.
 
 ### With omso Builder
