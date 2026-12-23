@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "name": "MetaScrub",
+  "group": "Kitedrake apps",
   "notes": [
     "Release build of MetaScrub.app (ad-hoc signed), the engine tests, and a self-test that cleans and edits a generated photo and PDF; then copies MetaScrub.app into /Applications/omso.",
     "Needs Xcode 26 or newer (macOS 26 SDK)."
